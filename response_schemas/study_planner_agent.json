@@ -1,0 +1,52 @@
+{
+  "agent_id": "699a9dcc67b05aafe128484d",
+  "agent_name": "Study Planner Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "weeklyPlan": [
+      {
+        "day": "string",
+        "date": "string",
+        "blocks": [
+          {
+            "subject": "string",
+            "topic": "string",
+            "startTime": "string",
+            "endTime": "string",
+            "duration": "number",
+            "isWeakSubject": "boolean",
+            "breakAfter": "boolean"
+          }
+        ]
+      }
+    ],
+    "dailyTasks": [
+      {
+        "id": "string",
+        "subject": "string",
+        "topic": "string",
+        "duration": "number",
+        "completed": "boolean",
+        "breakRecommendation": "string"
+      }
+    ],
+    "overallProgress": "number",
+    "subjectProgress": [
+      {
+        "subject": "string",
+        "progress": "number",
+        "hoursCompleted": "number",
+        "hoursRemaining": "number",
+        "isWeak": "boolean"
+      }
+    ],
+    "improvementSuggestions": ["string"],
+    "behindSchedule": "boolean",
+    "catchUpRecommendations": ["string"],
+    "totalStudyDays": "number",
+    "examCountdown": "number",
+    "dailyHoursRecommended": "number"
+  }
+}

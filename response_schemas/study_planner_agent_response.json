@@ -1,0 +1,106 @@
+{
+  "agent_name": "Study Planner Agent",
+  "agent_id": "699a9dcc67b05aafe128484d",
+  "description": "Generates personalized study timetables distributing subjects based on exam date, difficulty, and weak areas. Recalculates schedule and progress when topics are marked complete. Provides auto-adjusted plans and improvement suggestions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "weeklyPlan": [
+      {
+        "day": "string",
+        "date": "string",
+        "blocks": [
+          {
+            "subject": "string",
+            "topic": "string",
+            "startTime": "string",
+            "endTime": "string",
+            "duration": "number",
+            "isWeakSubject": "boolean",
+            "breakAfter": "boolean"
+          }
+        ]
+      }
+    ],
+    "dailyTasks": [
+      {
+        "id": "string",
+        "subject": "string",
+        "topic": "string",
+        "duration": "number",
+        "completed": "boolean",
+        "breakRecommendation": "string"
+      }
+    ],
+    "overallProgress": "number",
+    "subjectProgress": [
+      {
+        "subject": "string",
+        "progress": "number",
+        "hoursCompleted": "number",
+        "hoursRemaining": "number",
+        "isWeak": "boolean"
+      }
+    ],
+    "improvementSuggestions": [
+      "string"
+    ],
+    "behindSchedule": "boolean",
+    "catchUpRecommendations": [
+      "string"
+    ],
+    "totalStudyDays": "number",
+    "examCountdown": "number",
+    "dailyHoursRecommended": "number"
+  },
+  "example_response": {
+    "weeklyPlan": [
+      {
+        "day": "sample string",
+        "date": "sample string",
+        "blocks": [
+          {
+            "subject": "sample string",
+            "topic": "sample string",
+            "startTime": "sample string",
+            "endTime": "sample string",
+            "duration": 0,
+            "isWeakSubject": false,
+            "breakAfter": false
+          }
+        ]
+      }
+    ],
+    "dailyTasks": [
+      {
+        "id": "sample string",
+        "subject": "sample string",
+        "topic": "sample string",
+        "duration": 0,
+        "completed": false,
+        "breakRecommendation": "sample string"
+      }
+    ],
+    "overallProgress": 0,
+    "subjectProgress": [
+      {
+        "subject": "sample string",
+        "progress": 0,
+        "hoursCompleted": 0,
+        "hoursRemaining": 0,
+        "isWeak": false
+      }
+    ],
+    "improvementSuggestions": [
+      "sample string"
+    ],
+    "behindSchedule": false,
+    "catchUpRecommendations": [
+      "sample string"
+    ],
+    "totalStudyDays": 0,
+    "examCountdown": 0,
+    "dailyHoursRecommended": 0
+  }
+}

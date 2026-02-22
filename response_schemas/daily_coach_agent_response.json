@@ -1,0 +1,48 @@
+{
+  "agent_name": "Daily Coach Agent",
+  "agent_id": "699a9dccdd556abc9a926da9",
+  "description": "Reviews student progress each morning, generates a motivational study tip, provides revision session reminders, and alerts the student if they are falling behind schedule. Recommends smart breaks.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "motivationalTip": "string",
+    "revisionReminders": [
+      "string"
+    ],
+    "behindScheduleAlert": {
+      "isBehind": "boolean",
+      "message": "string",
+      "extraHoursNeeded": "number"
+    },
+    "breakRecommendations": [
+      "string"
+    ],
+    "dailySummary": "string",
+    "prioritySubjects": [
+      "string"
+    ],
+    "studyTechnique": "string",
+    "encouragement": "string"
+  },
+  "example_response": {
+    "motivationalTip": "sample string",
+    "revisionReminders": [
+      "sample string"
+    ],
+    "behindScheduleAlert": {
+      "isBehind": false,
+      "message": "sample string",
+      "extraHoursNeeded": 0
+    },
+    "breakRecommendations": [
+      "sample string"
+    ],
+    "dailySummary": "sample string",
+    "prioritySubjects": [
+      "sample string"
+    ],
+    "studyTechnique": "sample string",
+    "encouragement": "sample string"
+  }
+}

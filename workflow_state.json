@@ -1,0 +1,52 @@
+{
+  "agents": [
+    {
+      "agent_id": "699a9dcc67b05aafe128484d",
+      "name": "Study Planner Agent",
+      "node_id": "study_planner_agent",
+      "description": "Generates personalized study timetables distributing subjects based on exam date, difficulty, and weak areas. Recalculates schedule and progress when topics are marked complete. Provides auto-adjusted plans and improvement suggestions.",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "agent_type": "json",
+      "has_tools": false,
+      "has_knowledge_base": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "has_schedule": false
+    },
+    {
+      "agent_id": "699a9dccdd556abc9a926da9",
+      "name": "Daily Coach Agent",
+      "node_id": "daily_coach_agent",
+      "description": "Reviews student progress each morning, generates a motivational study tip, provides revision session reminders, and alerts the student if they are falling behind schedule. Recommends smart breaks.",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "agent_type": "json",
+      "has_tools": false,
+      "has_knowledge_base": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "has_schedule": true
+    }
+  ],
+  "schedules": [
+    {
+      "schedule_id": "699a9dd4399dfadeac3821f1",
+      "agent_id": "699a9dccdd556abc9a926da9",
+      "agent_name": "Daily Coach Agent",
+      "cron_expression": "0 8 * * *",
+      "timezone": "America/New_York",
+      "message": "Run daily morning coaching session. Review student progress, generate motivational tip, send revision reminders, and alert if behind schedule.",
+      "is_active": true,
+      "next_run_time": "2026-02-22T08:00:00-05:00",
+      "max_retries": 2,
+      "retry_delay": 300
+    }
+  ]
+}

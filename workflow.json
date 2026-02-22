@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Student Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "study_planner_agent",
+      "type": "Agent",
+      "label": "Study Planner Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "daily_coach_agent",
+      "type": "Agent",
+      "label": "Daily Coach Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "study_planner_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "daily_coach_agent"
+    }
+  ]
+}
